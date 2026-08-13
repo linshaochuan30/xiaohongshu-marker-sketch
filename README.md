@@ -28,6 +28,12 @@
 
 如果运行环境没有可用的生图工具，本 Skill 应先提醒用户完成配置，而不是只返回提示词或假装已经生成图片。不同模型对中文文字、风格延续和局部修改的稳定性不同，结果可能与 ChatGPT 内置生图不完全一致。
 
+## 案例展示
+
+| 杂志人物封面 | 信息长图 | 时尚人物速写 |
+| --- | --- | --- |
+| ![Why Not 杂志人物速写](examples/why-not-editorial-portrait.png) | ![WorkBuddy 省额度方法信息长图](examples/workbuddy-saving-guide.png) | ![刘亦菲时尚人物速写](examples/fashion-portrait-sketch.png) |
+
 ## 目录
 
 ```text
@@ -35,6 +41,10 @@ xiaohongshu-marker-sketch/
 ├── SKILL.md
 ├── evals/
 │   └── evals.json
+├── examples/
+│   ├── fashion-portrait-sketch.png
+│   ├── why-not-editorial-portrait.png
+│   └── workbuddy-saving-guide.png
 └── references/
     ├── fashion-handwriting.md
     ├── magazine-color-sketch.md
